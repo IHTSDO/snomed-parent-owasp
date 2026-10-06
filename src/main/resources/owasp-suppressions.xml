@@ -110,28 +110,28 @@
         <cve>CVE-2026-66299</cve>
     </suppress>
 
-    <suppress until="2026-09-01Z">
+    <suppress until="2026-12-31Z">
         <notes><![CDATA[
-        CVE-2026-40982, CVE-2026-41002 and CVE-2026-40981 affect spring-cloud-config-server only.
-        Projects use consul/vault config clients → not vulnerable.
-        ]]></notes>
-        <packageUrl regex="true">
-            ^pkg:maven/org\.springframework\.cloud/spring-cloud-(consul|vault)-config@4\.3\.0$
-        </packageUrl>
-        <cve>CVE-2026-40982</cve>
-        <cve>CVE-2026-41002</cve>
-        <cve>CVE-2026-40981</cve>
+   file names: spring-cloud-consul-config-5.0.3.jar, spring-cloud-starter-vault-config-5.0.2.jar
+   PIP-1292, PIP-1303, PIP-1304
+   CVE-2026-47894, CVE-2026-47836 and CVE-2026-47837 only affect spring-cloud-config-server (fixed in 5.0.5).
+   Matched via the spring_cloud_config CPE; projects use the consul/vault config clients, not the config server.
+   Expires to re-check once Spring Cloud 2026.0.0 (consul/vault 5.1.x) is GA.
+   ]]></notes>
+        <packageUrl regex="true">^pkg:maven/org\.springframework\.cloud/spring-cloud-(starter-)?(consul|vault)-config@5\.0\.\d+$</packageUrl>
+        <cve>CVE-2026-47894</cve>
+        <cve>CVE-2026-47836</cve>
+        <cve>CVE-2026-47837</cve>
     </suppress>
 
-    <suppress until="2026-09-01Z">
+    <suppress until="2026-12-31Z">
         <notes><![CDATA[
-        CVE-2026-40982, CVE-2026-41002 and CVE-2026-40981 only affect spring-cloud-config-server.
-        Starter modules (consul/vault) are not vulnerable.
-        ]]></notes>
-        <packageUrl regex="true">
-            ^pkg:maven/org\.springframework\.cloud/spring-cloud-starter-(consul|vault)-config@4\.3\.0$
-        </packageUrl>
-
+   file name: spring-cloud-starter-vault-config-5.0.2.jar
+   PIP-1018, PIP-1019, PIP-1020
+   CVE-2026-40982, CVE-2026-41002 and CVE-2026-40981 only affect spring-cloud-config-server (fixed in 5.0.3).
+   Matched via the spring_cloud_config CPE; projects use the consul/vault config clients, not the config server.
+   ]]></notes>
+        <packageUrl regex="true">^pkg:maven/org\.springframework\.cloud/spring-cloud-(starter-)?(consul|vault)-config@5\.0\.\d+$</packageUrl>
         <cve>CVE-2026-40982</cve>
         <cve>CVE-2026-41002</cve>
         <cve>CVE-2026-40981</cve>
